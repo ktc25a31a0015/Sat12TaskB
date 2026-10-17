@@ -1,10 +1,23 @@
 using System.Collections.Generic;
 using UnityEngine;
-using NaughtyAttributes;
 using System.Linq;
+
+public struct CaptureStruct
+{
+    public Transform enemyT;
+    public float angle;
+
+    public CaptureStruct(Transform enemyT, float angle)
+    {
+        this.enemyT = enemyT;
+        this.angle = angle;
+    }
+}
 
 public class EnemyCaptureSystem : MonoBehaviour
 {
+    [SerializeField, Min(1)] private int _maxCapture;
+
     [SerializeField] private Transform _EnemiesT;
 
     [SerializeField] private Vector3 _halfExtend;
@@ -14,24 +27,31 @@ public class EnemyCaptureSystem : MonoBehaviour
 
     public List<Transform> GetInsideEnemies()
     {
-        List<Transform> enemies = new();
-
-        Vector3 startPos = transform.position;
-        Vector3 endPos = transform.forward * _distance;
-
-        startPos -= _halfExtend;
-        endPos += _halfExtend;
+        List<CaptureStruct> structEnemies = new();
 
         foreach (Transform enemy in _EnemiesT)
         {
-            Vector3 localPos = transform.InverseTransformPoint(enemy.position);
+            Vector3 baseDir = transform.forward;
 
-            if (Mathf.Abs(localPos.x) > _halfExtend.x) continue;
-            if (Mathf.Abs(localPos.y) > _halfExtend.y) continue;
-            if (localPos.z < 0f) continue;
-            if (localPos.z > _distance) continue;
+            Vector3 targetMove = enemy.position - transform.position;
+            float length = Mathf.Sqrt((targetMove.x * targetMove.x) + (targetMove.y * targetMove.y) + (targetMove.z * targetMove.z));
+            Vector3 targetDir = targetMove / length;
 
-            enemies.Add(enemy);
+            float test = baseDir.x * targetDir.x + baseDir.y * targetDir.y + baseDir.z * targetDir.z;
+            float rad = Mathf.Acos(test);
+            float angle = (180 / Mathf.PI) * rad;
+
+            if (angle > 30f) continue;
+
+            structEnemies.Add(new CaptureStruct(enemy, angle));
+        }
+
+        structEnemies.Sort((a, b) => a.angle.CompareTo(b.angle));
+
+        List<Transform> enemies = new();
+        for(int i = 0; i < Mathf.Min(_maxCapture, structEnemies.Count); i++)
+        {
+            enemies.Add(structEnemies[i].enemyT);
         }
 
         List<Transform> addded = enemies.Except(_beforeEnemeis).ToList();
@@ -41,31 +61,19 @@ public class EnemyCaptureSystem : MonoBehaviour
         {
             if (!add.TryGetComponent(out EnemyManager mgr)) continue;
 
-            mgr.SetMaterial(true);
+            mgr.SetCapture(true);
         }
 
         foreach (var remove in removed)
         {
             if (!remove.TryGetComponent(out EnemyManager mgr)) continue;
 
-            mgr.SetMaterial(false);
+            mgr.SetCapture(false);
         }
 
         _beforeEnemeis.Clear();
         _beforeEnemeis = new(enemies);
 
         return enemies;
-    }
-
-    private void OnDrawGizmosSelected()
-    {
-        Gizmos.color = Color.blue;
-        Gizmos.matrix = Matrix4x4.TRS(
-            transform.position + transform.forward * (_distance * 0.5f),
-            transform.rotation,
-            new Vector3(_halfExtend.x * 2f, _halfExtend.y * 2f, _distance)
-        );
-        Gizmos.DrawWireCube(Vector3.zero, Vector3.one);
-        Gizmos.matrix = Matrix4x4.identity;
     }
 }

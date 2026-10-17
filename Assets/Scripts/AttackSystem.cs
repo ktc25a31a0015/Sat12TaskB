@@ -38,8 +38,8 @@ public class AttackSystem : MonoBehaviour
 
         for (int i = 0; i < enemyCount; i++)
         {
-            BulletManager bullet = Instantiate(_bulletPrefab, null);
-            bullet.Init(enemies[i], angle * i);
+            BulletManager bullet = Instantiate(_bulletPrefab, transform.position, transform.rotation, null);
+            bullet.Init(transform, enemies[i], angle * i);
         }
     }
 }

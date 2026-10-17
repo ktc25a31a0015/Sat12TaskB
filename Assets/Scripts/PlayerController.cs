@@ -2,6 +2,9 @@ using UnityEngine;
 
 public class PlayerController : MonoBehaviour
 {
+    [SerializeField, Min(0f)] private Vector2 _moveSpeed;
+    [SerializeField, Min(0f)] private Vector2 _lookSpeed;
+
     private InputSystem_Actions _inputActions;
 
     private float _pitch;
@@ -24,19 +27,17 @@ public class PlayerController : MonoBehaviour
 
     private void Update()
     {
-        /*
-        Vector2 moveInput = _inputActions.Player.Move.ReadValue<Vector2>();
-        transform.position += new Vector3(moveInput.x, 0f, moveInput.y);
-        */
+        Vector2 moveValue = _inputActions.Player.Move.ReadValue<Vector2>();
+        moveValue = moveValue.normalized * _moveSpeed * Time.deltaTime;
+        transform.position += transform.forward * moveValue.y;
+        transform.position += transform.right * moveValue.x;
 
-        Vector2 lookInput = _inputActions.Player.Look.ReadValue<Vector2>();
+        Vector2 lookValue = _inputActions.Player.Look.ReadValue<Vector2>();
+        lookValue = lookValue.normalized * _lookSpeed * Time.deltaTime;
 
-        _yaw += lookInput.x;
-        _yaw = Mathf.Clamp(_yaw, -60f, 60f);
+        _yaw += lookValue.x;
+        _pitch -= lookValue.y;
 
-        _pitch -= lookInput.y;
-        _pitch = Mathf.Clamp(_pitch, -30, 30f);
-
-        transform.rotation = Quaternion.Euler(_pitch, _yaw, 0f);
+        transform.eulerAngles = new Vector3(_pitch, _yaw, 0f);
     }
 }

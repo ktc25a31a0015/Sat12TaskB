@@ -11,19 +11,25 @@ public class EnemyManager : MonoBehaviour
 
     private Coroutine _coroutine;
 
+    private bool _capturing;
     private bool _hitting;
 
     private void Awake()
     {
         _meshRenderer = GetComponent<MeshRenderer>();
-        SetMaterial(false);
+        SetMaterial();
     }
 
-    public void SetMaterial(bool select)
+    private void SetMaterial()
     {
-        if (_hitting) return;
+        _meshRenderer.material = _hitting ? _redM : _capturing ? _yellowM : _whiteM;
+    }
 
-        _meshRenderer.material = select ? _yellowM : _whiteM;
+    public void SetCapture(bool capture)
+    {
+        _capturing = capture;
+
+        SetMaterial();
     }
 
     public void HitBullet()
@@ -39,11 +45,13 @@ public class EnemyManager : MonoBehaviour
     private IEnumerator HitCoroutine()
     {
         _hitting = true;
-        _meshRenderer.material = _redM;
+
+        SetMaterial();
 
         yield return new WaitForSeconds(0.5f);
 
-        _meshRenderer.material = _whiteM;
         _hitting = false;
+
+        SetMaterial();
     }
 }

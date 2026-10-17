@@ -10911,12 +10911,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 330585543}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 1, z: -5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 911404201}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &330585547
 MonoBehaviour:
@@ -29586,6 +29586,7 @@ Transform:
   - {fileID: 555481653}
   - {fileID: 475062403}
   - {fileID: 1194065755}
+  - {fileID: 330585546}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &911404202
@@ -29600,6 +29601,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 448ce57cda6fe4d4298594fe8aa2c23e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
+  _moveSpeed: {x: 5, y: 5}
+  _lookSpeed: {x: 10, y: 10}
 --- !u!114 &911404203
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -29612,6 +29615,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3fdc7c4d3a35cf4586f44c0efbd8894, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyCaptureSystem
+  _maxCapture: 12
   _EnemiesT: {fileID: 1702562894}
   _halfExtend: {x: 2, y: 2, z: 0}
   _distance: 30
@@ -66635,7 +66639,6 @@ MonoBehaviour:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
-  - {fileID: 330585546}
   - {fileID: 410087041}
   - {fileID: 832575519}
   - {fileID: 911404201}
