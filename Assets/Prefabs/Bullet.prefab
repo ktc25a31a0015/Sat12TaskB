@@ -100,6 +100,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2036213055541669614}
   - component: {fileID: 6852168501742966848}
+  - component: {fileID: 8010477872023095027}
   m_Layer: 0
   m_Name: Bullet
   m_TagString: Untagged
@@ -137,3 +138,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BulletManager
   _impactSec: 2
   _curveHalf: 5
+--- !u!114 &8010477872023095027
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3702610143121286984}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c1814b732147c04f9170558e3fceade, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BoxCollision
+  _size: {x: 0.1, y: 0.1, z: 0.4}
