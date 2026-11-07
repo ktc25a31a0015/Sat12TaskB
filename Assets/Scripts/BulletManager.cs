@@ -4,7 +4,6 @@ public class BulletManager : MonoBehaviour
 {
     [SerializeField] private float _impactSec;
     [SerializeField] private float _curveHalf;
-    [SerializeField] private Vector3 _defVel;
 
     private Transform _target;
     private float _time;
@@ -17,22 +16,11 @@ public class BulletManager : MonoBehaviour
 
         _target = target;
 
-        float rad = (Mathf.PI / 180) * (angle);
-        float x = Mathf.Cos(rad) * _curveHalf;
-        float y = Mathf.Sin(rad) * _curveHalf;
+        Quaternion rot = Quaternion.AngleAxis(angle, player.forward);
 
-        Vector3 a;
-        a.x = player.rotation.x;
-        a.y = player.rotation.y;
-        a.z = player.rotation.z;
-        float sin = Mathf.Sin(rad / 2);
-        float cos = Mathf.Cos(rad / 2);
-        Quaternion q = new(a.x * sin, a.y * sin, a.z * sin, cos);
-        Quaternion qA = new(-a.x * sin, -a.y * sin, -a.z * sin, cos);
-        Quaternion pq = new(x, y, _curveHalf, 0);
-        Quaternion pD = q * pq * qA;
+        Vector3 dir = rot * player.up;
 
-        _velocity = new Vector3(pD.x, pD.y, pD.z);
+        _velocity = dir * _curveHalf;
     }
 
     private void Update()

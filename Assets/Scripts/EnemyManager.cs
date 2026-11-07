@@ -22,7 +22,7 @@ public class EnemyManager : MonoBehaviour
 
     private void SetMaterial()
     {
-        _meshRenderer.material = _hitting ? _redM : _capturing ? _yellowM : _whiteM;
+        _meshRenderer.material = _hitting ? _yellowM : _capturing ? _redM : _whiteM;
     }
 
     public void SetCapture(bool capture)
