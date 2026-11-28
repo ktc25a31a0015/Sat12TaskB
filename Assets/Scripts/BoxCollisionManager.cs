@@ -4,8 +4,6 @@ using UnityEngine;
 
 public class BoxCollisionManager : MonoBehaviour
 {
-    [SerializeField] private Vector3 _chunkSize;
-
     public bool IsStarted { get; private set; } = false;
 
     private List<BoxCollision> cols = new();
@@ -49,11 +47,5 @@ public class BoxCollisionManager : MonoBehaviour
                 a.OnHit(b);
             }
         }
-    }
-
-    private void OnDrawGizmos()
-    {
-        Gizmos.color = Color.cyan;
-        Gizmos.DrawWireCube(transform.position, _chunkSize);
     }
 }
