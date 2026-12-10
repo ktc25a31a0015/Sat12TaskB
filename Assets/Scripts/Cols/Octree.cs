@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class Octree
 {
-    const int limit = 8;
+    const int limit = 8; // 矩形内に存在可能な静的コリジョンの数
 
     /*
      * nwUp,   neUp,   swUp,   seUp,
@@ -58,13 +58,30 @@ public class Octree
         };
 
         // 自身の持つコリジョンを８つの方向で分割
+        // コリジョンの軸の最大、最小の頂点のいずれかが入っている全ての矩形に追加する
         foreach (var col in cols)
         {
             Vector3 colPos = col.transform.position;
 
-            int index = GetSeparateIndex(colPos);
+            Vector3[] points = new Vector3[6]
+            {
+                new(colPos.x + halfExtents, colPos.y, colPos.z), new(colPos.x - halfExtents, colPos.y, colPos.z),
+                new(colPos.x, colPos.y + halfExtents, colPos.z), new(colPos.x, colPos.y - halfExtents, colPos.z),
+                new(colPos.x, colPos.y, colPos.z + halfExtents), new(colPos.x, colPos.y, colPos.z - halfExtents)
+            };
 
-            separate[index].Add(col);
+            // 重複せず、全ての矩形 ID を取得
+            HashSet<int> indices = new();
+            foreach (Vector3 point in points)
+            {
+                indices.Add(GetSeparateIndex(point));
+            }
+
+            // 少しでも当たっている全ての矩形に自身を追加
+            foreach (int index in indices)
+            {
+                separate[index].Add(col);
+            }
         }
 
         float separateExtents = halfExtents / 2f;
@@ -94,28 +111,7 @@ public class Octree
     {
         if (!_initialized) return;
 
-        Vector2 x = new(_position.x + _halfExtents, _position.x - _halfExtents);
-        Vector2 y = new(_position.y + _halfExtents, _position.y - _halfExtents);
-        Vector2 z = new(_position.z + _halfExtents, _position.z - _halfExtents);
-
-        Vector3[] points = new Vector3[8]
-        {
-            new(x.x, y.x, z.x), new(x.y, y.x, z.x), new(x.x, y.x, z.y), new(x.y, y.x, z.y),
-            new(x.x, y.y, z.x), new(x.y, y.y, z.x), new(x.x, y.y, z.y), new(x.y, y.y, z.y)
-        };
-
-        Debug.DrawLine(points[0], points[1]);
-        Debug.DrawLine(points[0], points[2]);
-        Debug.DrawLine(points[0], points[4]);
-        Debug.DrawLine(points[1], points[3]);
-        Debug.DrawLine(points[1], points[5]);
-        Debug.DrawLine(points[2], points[3]);
-        Debug.DrawLine(points[2], points[6]);
-        Debug.DrawLine(points[3], points[7]);
-        Debug.DrawLine(points[4], points[5]);
-        Debug.DrawLine(points[4], points[6]);
-        Debug.DrawLine(points[5], points[7]);
-        Debug.DrawLine(points[6], points[7]);
+        // Visualize(); // 有効な矩形のみ表示
 
         if (!_separated) // 分割していなければ
         {
@@ -148,5 +144,32 @@ public class Octree
             target.OnHit();
             stat.OnHit();
         }
+    }
+
+    // 矩形の表示
+    private void Visualize()
+    {
+        Vector2 x = new(_position.x + _halfExtents, _position.x - _halfExtents);
+        Vector2 y = new(_position.y + _halfExtents, _position.y - _halfExtents);
+        Vector2 z = new(_position.z + _halfExtents, _position.z - _halfExtents);
+
+        Vector3[] points = new Vector3[8]
+        {
+            new(x.x, y.x, z.x), new(x.y, y.x, z.x), new(x.x, y.x, z.y), new(x.y, y.x, z.y),
+            new(x.x, y.y, z.x), new(x.y, y.y, z.x), new(x.x, y.y, z.y), new(x.y, y.y, z.y)
+        };
+
+        Debug.DrawLine(points[0], points[1]);
+        Debug.DrawLine(points[0], points[2]);
+        Debug.DrawLine(points[0], points[4]);
+        Debug.DrawLine(points[1], points[3]);
+        Debug.DrawLine(points[1], points[5]);
+        Debug.DrawLine(points[2], points[3]);
+        Debug.DrawLine(points[2], points[6]);
+        Debug.DrawLine(points[3], points[7]);
+        Debug.DrawLine(points[4], points[5]);
+        Debug.DrawLine(points[4], points[6]);
+        Debug.DrawLine(points[5], points[7]);
+        Debug.DrawLine(points[6], points[7]);
     }
 }
