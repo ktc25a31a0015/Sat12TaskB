@@ -9,13 +9,14 @@ public class Octree
      * nwUp,   neUp,   swUp,   seUp,
      * nwDown, neDown, swDown, seDown
     */
-    private List<Octree> _children = new();
+    private List<Octree> _children;
 
     private bool _initialized = false;
     private bool _separated = false;
 
     private List<Collision> _statics;
     private Vector3 _position;
+    private float _halfExtents; // 矩形の表示用（基本使わない）
 
     private int GetSeparateIndex(Vector3 targetPos)
     {
@@ -41,6 +42,7 @@ public class Octree
         _initialized = true;
 
         _position = selfPos;
+        _halfExtents = halfExtents;
 
         if (cols.Count <= limit)
         {
@@ -49,7 +51,11 @@ public class Octree
             return;
         }
 
-        List<List<Collision>> separate = new();
+        List<List<Collision>> separate = new(8)
+        {
+            new(), new(), new(), new(),
+            new(), new(), new(), new()
+        };
 
         // 自身の持つコリジョンを８つの方向で分割
         foreach (var col in cols)
@@ -58,11 +64,16 @@ public class Octree
 
             int index = GetSeparateIndex(colPos);
 
-            separate.Add(new());
             separate[index].Add(col);
         }
 
         float separateExtents = halfExtents / 2f;
+
+        _children = new(8)
+        {
+            new(), new(), new(), new(),
+            new(), new(), new(), new()
+        };
 
         // 分割したコリジョンを対応する子どもたちへ
         for (int i = 0; i < 8; i++)
@@ -83,6 +94,29 @@ public class Octree
     {
         if (!_initialized) return;
 
+        Vector2 x = new(_position.x + _halfExtents, _position.x - _halfExtents);
+        Vector2 y = new(_position.y + _halfExtents, _position.y - _halfExtents);
+        Vector2 z = new(_position.z + _halfExtents, _position.z - _halfExtents);
+
+        Vector3[] points = new Vector3[8]
+        {
+            new(x.x, y.x, z.x), new(x.y, y.x, z.x), new(x.x, y.x, z.y), new(x.y, y.x, z.y),
+            new(x.x, y.y, z.x), new(x.y, y.y, z.x), new(x.x, y.y, z.y), new(x.y, y.y, z.y)
+        };
+
+        Debug.DrawLine(points[0], points[1]);
+        Debug.DrawLine(points[0], points[2]);
+        Debug.DrawLine(points[0], points[4]);
+        Debug.DrawLine(points[1], points[3]);
+        Debug.DrawLine(points[1], points[5]);
+        Debug.DrawLine(points[2], points[3]);
+        Debug.DrawLine(points[2], points[6]);
+        Debug.DrawLine(points[3], points[7]);
+        Debug.DrawLine(points[4], points[5]);
+        Debug.DrawLine(points[4], points[6]);
+        Debug.DrawLine(points[5], points[7]);
+        Debug.DrawLine(points[6], points[7]);
+
         if (!_separated) // 分割していなければ
         {
             Checking(target);
@@ -90,6 +124,7 @@ public class Octree
             return;
         }
 
+        // 当たり判定の方向の矩形だけ有効化
         int index = GetSeparateIndex(target.transform.position);
 
         _children[index].CheckStart(target);
@@ -101,12 +136,14 @@ public class Octree
 
         foreach (var stat in _statics)
         {
+            if (target == stat) continue;
+
             float addR = target.Radius + stat.Radius;
 
             Vector3 diff = target.transform.position - stat.transform.position;
             float distance = Mathf.Sqrt((diff.x * diff.x) + (diff.y * diff.y) + (diff.z * diff.z));
 
-            if (addR < distance) return;
+            if (addR < distance) continue;
 
             target.OnHit();
             stat.OnHit();
