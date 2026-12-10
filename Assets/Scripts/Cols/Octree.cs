@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Threading.Tasks;
 using UnityEngine;
 
 public class Octree
@@ -63,23 +64,23 @@ public class Octree
         {
             Vector3 colPos = col.transform.position;
 
-            Vector3[] points = new Vector3[6]
+            int[] indices = new int[6]
             {
-                new(colPos.x + halfExtents, colPos.y, colPos.z), new(colPos.x - halfExtents, colPos.y, colPos.z),
-                new(colPos.x, colPos.y + halfExtents, colPos.z), new(colPos.x, colPos.y - halfExtents, colPos.z),
-                new(colPos.x, colPos.y, colPos.z + halfExtents), new(colPos.x, colPos.y, colPos.z - halfExtents)
+                GetSeparateIndex(new(colPos.x + halfExtents, colPos.y, colPos.z)),
+                GetSeparateIndex(new(colPos.x - halfExtents, colPos.y, colPos.z)),
+                GetSeparateIndex(new(colPos.x, colPos.y + halfExtents, colPos.z)),
+                GetSeparateIndex(new(colPos.x, colPos.y - halfExtents, colPos.z)),
+                GetSeparateIndex(new(colPos.x, colPos.y, colPos.z + halfExtents)),
+                GetSeparateIndex(new(colPos.x, colPos.y, colPos.z - halfExtents))
             };
 
-            // 重複せず、全ての矩形 ID を取得
-            HashSet<int> indices = new();
-            foreach (Vector3 point in points)
-            {
-                indices.Add(GetSeparateIndex(point));
-            }
-
-            // 少しでも当たっている全ての矩形に自身を追加
+            int[] added = new int[8] { -1, -1, -1, -1, -1, -1, -1, -1 };
             foreach (int index in indices)
             {
+                if (added[index] == index) continue;
+
+                added[index] = index;
+
                 separate[index].Add(col);
             }
         }
@@ -101,7 +102,7 @@ public class Octree
             separatePos.z += i % 4 < 2 ? separateExtents : -separateExtents; // 前方向か
 
             _children[i] = new Octree();
-            _children[i].Init(separate[i], separatePos, separateExtents);
+            Task.Run(() => _children[i].Init(separate[i], separatePos, separateExtents));
         }
 
         _separated = true;
