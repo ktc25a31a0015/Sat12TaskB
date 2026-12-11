@@ -1,5 +1,4 @@
 using System.Collections.Generic;
-using System.Threading.Tasks;
 using UnityEngine;
 
 public class Octree
@@ -15,7 +14,7 @@ public class Octree
     private bool _initialized = false;
     private bool _separated = false;
 
-    private List<Collision> _statics;
+    private HashSet<Collision> _statics;
     private Vector3 _position;
     private float _halfExtents; // 矩形の表示用（基本使わない）
 
@@ -36,7 +35,7 @@ public class Octree
         return index;
     }
 
-    public void Init(List<Collision> cols, Vector3 selfPos, float halfExtents)
+    public void Init(HashSet<Collision> cols, Vector3 selfPos, float halfExtents)
     {
         if (_initialized) return;
 
@@ -47,12 +46,12 @@ public class Octree
 
         if (cols.Count <= limit)
         {
-            _statics = new List<Collision>(cols);
+            _statics = new HashSet<Collision>(cols);
 
             return;
         }
 
-        List<List<Collision>> separate = new(8)
+        List<HashSet<Collision>> separate = new(8)
         {
             new(), new(), new(), new(),
             new(), new(), new(), new()
@@ -63,26 +62,14 @@ public class Octree
         foreach (var col in cols)
         {
             Vector3 colPos = col.transform.position;
+            float radius = col.Radius;
 
-            int[] indices = new int[6]
-            {
-                GetSeparateIndex(new(colPos.x + halfExtents, colPos.y, colPos.z)),
-                GetSeparateIndex(new(colPos.x - halfExtents, colPos.y, colPos.z)),
-                GetSeparateIndex(new(colPos.x, colPos.y + halfExtents, colPos.z)),
-                GetSeparateIndex(new(colPos.x, colPos.y - halfExtents, colPos.z)),
-                GetSeparateIndex(new(colPos.x, colPos.y, colPos.z + halfExtents)),
-                GetSeparateIndex(new(colPos.x, colPos.y, colPos.z - halfExtents))
-            };
-
-            int[] added = new int[8] { -1, -1, -1, -1, -1, -1, -1, -1 };
-            foreach (int index in indices)
-            {
-                if (added[index] == index) continue;
-
-                added[index] = index;
-
-                separate[index].Add(col);
-            }
+            separate[GetSeparateIndex(new(colPos.x + radius, colPos.y, colPos.z))].Add(col);
+            separate[GetSeparateIndex(new(colPos.x - radius, colPos.y, colPos.z))].Add(col);
+            separate[GetSeparateIndex(new(colPos.x, colPos.y + radius, colPos.z))].Add(col);
+            separate[GetSeparateIndex(new(colPos.x, colPos.y - radius, colPos.z))].Add(col);
+            separate[GetSeparateIndex(new(colPos.x, colPos.y, colPos.z + radius))].Add(col);
+            separate[GetSeparateIndex(new(colPos.x, colPos.y, colPos.z - radius))].Add(col);
         }
 
         float separateExtents = halfExtents / 2f;
@@ -101,8 +88,7 @@ public class Octree
             separatePos.y += i < 4 ? separateExtents : -separateExtents; // 上方向か
             separatePos.z += i % 4 < 2 ? separateExtents : -separateExtents; // 前方向か
 
-            _children[i] = new Octree();
-            Task.Run(() => _children[i].Init(separate[i], separatePos, separateExtents));
+            _children[i].Init(separate[i], separatePos, separateExtents);
         }
 
         _separated = true;

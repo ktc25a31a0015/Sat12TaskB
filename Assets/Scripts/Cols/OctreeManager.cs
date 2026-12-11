@@ -13,7 +13,7 @@ public class OctreeManager : MonoBehaviour
         List<Collision> cols = FindObjectsByType<Collision>(FindObjectsSortMode.None).ToList();
         cols.RemoveAll(m => !m.IsStatic);
 
-        _baseTree.Init(cols, Vector3.zero, _halfExtents);
+        _baseTree.Init(cols.ToHashSet(), Vector3.zero, _halfExtents);
     }
 
     private void Update()
