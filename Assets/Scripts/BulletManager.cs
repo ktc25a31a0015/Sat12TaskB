@@ -2,6 +2,8 @@ using UnityEngine;
 
 public class BulletManager : MonoBehaviour
 {
+    private Collision _collision;
+
     [SerializeField] private float _impactSec;
     [SerializeField] private float _curveHalf;
 
@@ -9,6 +11,21 @@ public class BulletManager : MonoBehaviour
     private float _time;
     private Vector3 _acceleration;
     private Vector3 _velocity;
+
+    private void Awake()
+    {
+        _collision = GetComponent<Collision>();
+    }
+
+    private void OnEnable()
+    {
+        _collision.OnHitStarted += OnHitStarted;
+    }
+
+    private void OnDisable()
+    {
+        _collision.OnHitStarted -= OnHitStarted;
+    }
 
     public void Init(Transform player, Transform target, float angle)
     {
@@ -31,20 +48,20 @@ public class BulletManager : MonoBehaviour
 
         _time -= Time.deltaTime;
 
-        if (_time < 0f)
-        {
-            if (_target.TryGetComponent(out EnemyManager enemy))
-            {
-                enemy.HitBullet();
-            }
-
-            Destroy(gameObject);
-
-            return;
-        }
+        if (_time < 0f) return;
 
         _velocity += _acceleration * Time.deltaTime;
         transform.position += _velocity * Time.deltaTime;
         transform.rotation = Quaternion.LookRotation(_velocity);
+    }
+
+    private void OnHitStarted(Collision hit)
+    {
+        if (hit.TryGetComponent(out EnemyManager enemy))
+        {
+            enemy.HitBullet();
+        }
+
+        Destroy(gameObject);
     }
 }

@@ -128,8 +128,8 @@ public class Octree
 
             if (addR < distance) continue;
 
-            target.OnHit();
-            stat.OnHit();
+            target.OnHit(stat);
+            stat.OnHit(target);
         }
     }
 
