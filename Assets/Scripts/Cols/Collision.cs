@@ -8,8 +8,8 @@ public class Collision : MonoBehaviour
     [SerializeField] private bool _isStatic;
     public bool IsStatic => _isStatic;
 
-    [SerializeField] private float _radius;
-    public float Radius => _radius;
+    [SerializeField] private Vector3 _size;
+    public Vector3 HalfSize => _size * 0.5f;
 
     private HashSet<Collision> _beforeHittings = new();
     private HashSet<Collision> _currHittings = new();
@@ -17,6 +17,25 @@ public class Collision : MonoBehaviour
     public event Action<Collision> OnHitStarted;
     public event Action<Collision> OnHitting;
     public event Action<Collision> OnHitFinished;
+
+    /// <returns> ‘S‚Ä‚Ì’¸“_ˆÊ’u‚ðŽæ“¾ </returns>
+    public List<Vector3> GetVertices()
+    {
+        Vector3 plus = transform.position + HalfSize;
+        Vector3 minus = transform.position - HalfSize;
+
+        return new()
+        {
+            new(plus.x, plus.y, plus.z),
+            new(plus.x, plus.y, minus.z),
+            new(plus.x, minus.y, plus.z),
+            new(plus.x, minus.y, minus.z),
+            new(minus.x, plus.y, plus.z),
+            new(minus.x, plus.y, minus.z),
+            new(minus.x, minus.y, plus.z),
+            new(minus.x, minus.y, minus.z),
+        };
+    }
 
     public void OnHit(Collision hit)
     {
@@ -46,6 +65,6 @@ public class Collision : MonoBehaviour
     private void OnDrawGizmosSelected()
     {
         Gizmos.color = Color.blue;
-        Gizmos.DrawSphere(transform.position, Radius);
+        Gizmos.DrawWireCube(transform.position, _size);
     }
 }

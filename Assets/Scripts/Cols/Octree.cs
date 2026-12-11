@@ -58,18 +58,13 @@ public class Octree
         };
 
         // 自身の持つコリジョンを８つの方向で分割
-        // コリジョンの軸の最大、最小の頂点のいずれかが入っている全ての矩形に追加する
+        // コリジョンのいずれかの頂点が入っている全ての矩形に追加する
         foreach (var col in cols)
         {
-            Vector3 colPos = col.transform.position;
-            float radius = col.Radius;
-
-            separate[GetSeparateIndex(new(colPos.x + radius, colPos.y, colPos.z))].Add(col);
-            separate[GetSeparateIndex(new(colPos.x - radius, colPos.y, colPos.z))].Add(col);
-            separate[GetSeparateIndex(new(colPos.x, colPos.y + radius, colPos.z))].Add(col);
-            separate[GetSeparateIndex(new(colPos.x, colPos.y - radius, colPos.z))].Add(col);
-            separate[GetSeparateIndex(new(colPos.x, colPos.y, colPos.z + radius))].Add(col);
-            separate[GetSeparateIndex(new(colPos.x, colPos.y, colPos.z - radius))].Add(col);
+            foreach (var pos in col.GetVertices())
+            {
+                separate[GetSeparateIndex(pos)].Add(col);
+            }
         }
 
         float separateExtents = halfExtents / 2f;
@@ -121,12 +116,12 @@ public class Octree
         {
             if (target == stat) continue;
 
-            float addR = target.Radius + stat.Radius;
-
             Vector3 diff = target.transform.position - stat.transform.position;
-            float distance = Mathf.Sqrt((diff.x * diff.x) + (diff.y * diff.y) + (diff.z * diff.z));
+            Vector3 size = stat.HalfSize + target.HalfSize;
 
-            if (addR < distance) continue;
+            if (diff.x > size.x) continue;
+            if (diff.z > size.z) continue;
+            if (diff.y > size.y) continue;
 
             target.OnHit(stat);
             stat.OnHit(target);
