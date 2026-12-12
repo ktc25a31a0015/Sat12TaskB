@@ -20,7 +20,6 @@ public class EnemyCaptureSystem : MonoBehaviour
 
     [SerializeField] private Transform _EnemiesT;
 
-    [SerializeField] private Vector3 _halfExtend;
     [SerializeField] private float _distance;
 
     private List<Transform> _beforeEnemeis = new();
@@ -29,6 +28,7 @@ public class EnemyCaptureSystem : MonoBehaviour
     {
         List<CaptureStruct> structEnemies = new();
 
+        // ”ÍˆÍ“à‚Ì‘S‚Ä‚Ì“G‚ğæ“¾
         foreach (Transform enemy in _EnemiesT)
         {
             Vector3 baseDir = transform.forward;
@@ -46,29 +46,34 @@ public class EnemyCaptureSystem : MonoBehaviour
             structEnemies.Add(new CaptureStruct(enemy, angle));
         }
 
-        structEnemies.Sort((a, b) => a.angle.CompareTo(b.angle));
-
+        // w’è”‚ğƒ‰ƒ“ƒ_ƒ€‚Éæ“¾
+        int max = Mathf.Min(_maxCapture, structEnemies.Count);
+        List<int> gotList = new();
         List<Transform> enemies = new();
-        for(int i = 0; i < Mathf.Min(_maxCapture, structEnemies.Count); i++)
+        for(int i = 0; i < max; i++)
         {
-            enemies.Add(structEnemies[i].enemyT);
+            int index = 0;
+
+            do
+            {
+                index = Random.Range(0, max);
+            } while (gotList.Contains(index));
+
+            enemies.Add(structEnemies[index].enemyT);
         }
 
-        List<Transform> addded = enemies.Except(_beforeEnemeis).ToList();
-        List<Transform> removed = _beforeEnemeis.Except(enemies).ToList();
-
-        foreach (var add in addded)
+        foreach (var before in _beforeEnemeis)
         {
-            if (!add.TryGetComponent(out EnemyManager mgr)) continue;
-
-            mgr.SetCapture(true);
-        }
-
-        foreach (var remove in removed)
-        {
-            if (!remove.TryGetComponent(out EnemyManager mgr)) continue;
+            if (!before.TryGetComponent(out EnemyManager mgr)) continue;
 
             mgr.SetCapture(false);
+        }
+
+        foreach (var after in enemies)
+        {
+            if (!after.TryGetComponent(out EnemyManager mgr)) continue;
+
+            mgr.SetCapture(true);
         }
 
         _beforeEnemeis.Clear();

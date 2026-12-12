@@ -44,7 +44,7 @@ public class BulletManager : MonoBehaviour
     {
         if (_target == null) return;
 
-        _acceleration = 2f / (_time * _time) * (_target.position - transform.position - _time * _velocity);
+        _acceleration = (_target.position - transform.position - _time * _velocity) * 2f / (_time * _time);
 
         _time -= Time.deltaTime;
 

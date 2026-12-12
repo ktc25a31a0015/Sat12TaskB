@@ -1,6 +1,5 @@
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 public class AttackSystem : MonoBehaviour
 {
@@ -17,18 +16,19 @@ public class AttackSystem : MonoBehaviour
     private void OnEnable()
     {
         _inputActions.Enable();
-        _inputActions.Player.Attack.performed += OnAttacked;
     }
 
     private void OnDisable()
     {
-        _inputActions.Player.Attack.performed -= OnAttacked;
         _inputActions.Disable();
     }
 
-    private void OnAttacked(InputAction.CallbackContext _)
+    private void Update()
     {
-        Attack(_playerManager.enemies);
+        if (_inputActions.Player.Attack.WasReleasedThisFrame())
+        {
+            Attack(_playerManager.enemies);
+        }
     }
 
     private void Attack(List<Transform> enemies)

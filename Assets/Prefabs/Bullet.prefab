@@ -137,7 +137,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BulletManager
   _impactSec: 2
-  _curveHalf: 5
+  _curveHalf: 10
 --- !u!114 &872974247423930790
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -151,5 +151,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 0
-  _radius: 0.3
   _size: {x: 0.2, y: 0.2, z: 0.8}
