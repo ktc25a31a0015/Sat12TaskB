@@ -48,11 +48,30 @@ public class BulletManager : MonoBehaviour
 
         _time -= Time.deltaTime;
 
-        if (_time < 0f) return;
+        if (_time < 0f)
+        {
+            transform.position = _target.position;
+
+            return;
+        }
 
         _velocity += _acceleration * Time.deltaTime;
         transform.position += _velocity * Time.deltaTime;
-        transform.rotation = Quaternion.LookRotation(_velocity);
+
+        Vector3 target = _velocity.normalized;
+        Vector3 norm = Vector3.forward;
+        float dot = Vector3.Dot(norm, target);
+        float theta = Mathf.Acos(dot);
+        Vector3 cross = Vector3.Cross(norm, target);
+        Quaternion q;
+        cross = cross.normalized;
+        theta /= 2f;
+        float sin = Mathf.Sin(theta);
+        q.x = cross.x * sin;
+        q.y = cross.y * sin;
+        q.z = cross.z * sin;
+        q.w = Mathf.Cos(theta);
+        transform.rotation = q;
     }
 
     private void OnHitStarted(Collision hit)
