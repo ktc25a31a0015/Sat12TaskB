@@ -239,7 +239,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &6724311
 GameObject:
@@ -361,7 +360,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &12863552
 GameObject:
@@ -483,7 +481,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &15109672
 GameObject:
@@ -605,7 +602,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &15996846
 GameObject:
@@ -727,7 +723,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &31984214
 GameObject:
@@ -849,7 +844,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &35705483
 GameObject:
@@ -971,7 +965,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &36721968
 GameObject:
@@ -1093,7 +1086,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &37502235
 GameObject:
@@ -1215,7 +1207,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!4 &39862857 stripped
 Transform:
@@ -1342,7 +1333,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &52614668
 GameObject:
@@ -1464,7 +1454,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &55779341
 GameObject:
@@ -1586,7 +1575,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &60473558
 GameObject:
@@ -1708,7 +1696,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &62134343
 GameObject:
@@ -1874,7 +1861,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &71118572
 GameObject:
@@ -1996,7 +1982,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &72314309
 GameObject:
@@ -2118,7 +2103,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &72364039
 GameObject:
@@ -2240,7 +2224,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &75535119
 GameObject:
@@ -2362,7 +2345,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &78265566
 GameObject:
@@ -2484,7 +2466,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &80666561
 GameObject:
@@ -2606,7 +2587,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &85020220
 GameObject:
@@ -2728,7 +2708,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &85261685
 GameObject:
@@ -2850,7 +2829,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &86282615
 GameObject:
@@ -2972,7 +2950,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &87242790
 GameObject:
@@ -3094,7 +3071,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &87448919
 GameObject:
@@ -3216,7 +3192,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &88282648
 GameObject:
@@ -3338,7 +3313,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &96707801
 GameObject:
@@ -3460,7 +3434,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &102754155
 GameObject:
@@ -3582,7 +3555,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &115940795
 GameObject:
@@ -3704,7 +3676,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &116927709
 GameObject:
@@ -3826,7 +3797,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &117311948
 GameObject:
@@ -3948,7 +3918,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &121752321
 GameObject:
@@ -4070,7 +4039,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &129597930
 GameObject:
@@ -4192,7 +4160,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &133561230
 GameObject:
@@ -4314,7 +4281,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &134525403
 GameObject:
@@ -4436,7 +4402,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &135220881
 GameObject:
@@ -4558,7 +4523,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &137072017
 GameObject:
@@ -4680,7 +4644,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &137876764
 GameObject:
@@ -4802,7 +4765,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &138605497
 GameObject:
@@ -4924,7 +4886,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &142230492
 GameObject:
@@ -5046,7 +5007,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &148723540
 GameObject:
@@ -5168,7 +5128,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &154186562
 GameObject:
@@ -5290,7 +5249,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &163776963
 GameObject:
@@ -5412,7 +5370,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &165554736
 GameObject:
@@ -5534,7 +5491,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &166018892
 GameObject:
@@ -5656,7 +5612,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &166593722
 GameObject:
@@ -5778,7 +5733,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &166872105
 GameObject:
@@ -5900,7 +5854,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &177938264
 GameObject:
@@ -6022,7 +5975,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &181827584
 GameObject:
@@ -6144,7 +6096,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &183553055
 GameObject:
@@ -6266,7 +6217,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &183661674
 GameObject:
@@ -6388,7 +6338,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &193802166
 GameObject:
@@ -6510,7 +6459,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &196876389
 GameObject:
@@ -6632,7 +6580,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &197145931
 GameObject:
@@ -6754,7 +6701,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &199839579
 GameObject:
@@ -6876,7 +6822,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &202220258
 GameObject:
@@ -6998,7 +6943,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &206798499
 GameObject:
@@ -7120,7 +7064,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &211808290
 GameObject:
@@ -7242,7 +7185,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &212402328
 GameObject:
@@ -7364,7 +7306,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &212653743
 GameObject:
@@ -7486,7 +7427,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &212906518
 GameObject:
@@ -7608,7 +7548,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &213811640
 GameObject:
@@ -7730,7 +7669,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &215710536
 GameObject:
@@ -7852,7 +7790,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &217908799
 GameObject:
@@ -7974,7 +7911,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &218406579
 GameObject:
@@ -8096,7 +8032,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &226721086
 GameObject:
@@ -8218,7 +8153,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &229406999
 GameObject:
@@ -8340,7 +8274,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &232760985
 GameObject:
@@ -8462,7 +8395,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &232922133
 GameObject:
@@ -8584,7 +8516,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &233470744
 GameObject:
@@ -8706,7 +8637,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &234662217
 GameObject:
@@ -8828,7 +8758,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &237832925
 GameObject:
@@ -8950,7 +8879,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &238572421
 GameObject:
@@ -9072,7 +9000,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &240710581
 GameObject:
@@ -9194,7 +9121,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &241927679
 GameObject:
@@ -9316,7 +9242,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &243789044
 GameObject:
@@ -9438,7 +9363,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &243805631
 GameObject:
@@ -9560,7 +9484,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &244338275
 GameObject:
@@ -9682,7 +9605,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &246016899
 GameObject:
@@ -9804,7 +9726,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &247699578
 GameObject:
@@ -9926,7 +9847,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &253699884
 GameObject:
@@ -10048,7 +9968,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &258447671
 GameObject:
@@ -10170,7 +10089,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &262812262
 GameObject:
@@ -10292,7 +10210,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &268655134
 GameObject:
@@ -10414,7 +10331,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &276789472
 GameObject:
@@ -10536,7 +10452,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &278208196
 GameObject:
@@ -10658,7 +10573,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &278990129
 GameObject:
@@ -10780,7 +10694,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &279825680
 GameObject:
@@ -10902,7 +10815,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &286183424
 GameObject:
@@ -11024,7 +10936,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &291507392
 GameObject:
@@ -11146,7 +11057,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &292980981
 GameObject:
@@ -11268,7 +11178,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &308197504
 GameObject:
@@ -11390,7 +11299,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &314428289
 GameObject:
@@ -11512,7 +11420,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &315207658
 GameObject:
@@ -11634,7 +11541,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &316209520
 GameObject:
@@ -11756,7 +11662,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &317799656
 GameObject:
@@ -11878,7 +11783,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &318838805
 GameObject:
@@ -12000,7 +11904,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &320699498
 GameObject:
@@ -12122,7 +12025,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &321825897
 GameObject:
@@ -12244,7 +12146,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &322953640
 GameObject:
@@ -12366,7 +12267,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &330585543
 GameObject:
@@ -12625,7 +12525,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &331520295
 GameObject:
@@ -12747,7 +12646,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &332821553
 GameObject:
@@ -12869,7 +12767,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &334737514
 GameObject:
@@ -12991,7 +12888,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &337607881
 GameObject:
@@ -13113,7 +13009,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &337734273
 GameObject:
@@ -13235,7 +13130,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &341907616
 GameObject:
@@ -13357,7 +13251,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &345464958
 GameObject:
@@ -13479,7 +13372,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &346112402
 GameObject:
@@ -13601,7 +13493,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &346285385
 GameObject:
@@ -13723,7 +13614,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &349722572
 GameObject:
@@ -13845,7 +13735,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &356967030
 GameObject:
@@ -13967,7 +13856,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &360907915
 GameObject:
@@ -14089,7 +13977,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &361231863
 GameObject:
@@ -14211,7 +14098,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &368630577
 GameObject:
@@ -14333,7 +14219,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &371145444
 GameObject:
@@ -14455,7 +14340,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &373276842
 GameObject:
@@ -14577,7 +14461,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &377753963
 GameObject:
@@ -14699,7 +14582,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &389599537
 GameObject:
@@ -14821,7 +14703,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &396850542
 GameObject:
@@ -14943,7 +14824,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &408070882
 GameObject:
@@ -15065,7 +14945,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &409785241
 GameObject:
@@ -15187,7 +15066,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &410087039
 GameObject:
@@ -15436,7 +15314,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &413135160
 GameObject:
@@ -15558,7 +15435,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &414471868
 GameObject:
@@ -15680,7 +15556,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &416451872
 GameObject:
@@ -15802,7 +15677,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &417250287
 GameObject:
@@ -15924,7 +15798,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &419249054
 GameObject:
@@ -16046,7 +15919,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &423503412
 GameObject:
@@ -16168,7 +16040,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &423813240
 GameObject:
@@ -16290,7 +16161,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &431731052
 GameObject:
@@ -16412,7 +16282,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &438724900
 GameObject:
@@ -16534,7 +16403,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &443000526
 GameObject:
@@ -16656,7 +16524,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &444903571
 GameObject:
@@ -16778,7 +16645,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &446266803
 GameObject:
@@ -16900,7 +16766,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &449001112
 GameObject:
@@ -17022,7 +16887,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &452027082
 GameObject:
@@ -17144,7 +17008,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &452106776
 GameObject:
@@ -17266,7 +17129,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &455535451
 GameObject:
@@ -17388,7 +17250,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &457489688
 GameObject:
@@ -17510,7 +17371,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &465548506
 GameObject:
@@ -17632,7 +17492,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &469439589
 GameObject:
@@ -17754,7 +17613,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &471202536
 GameObject:
@@ -17876,7 +17734,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &473698399
 GameObject:
@@ -17998,7 +17855,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &475062402
 GameObject:
@@ -18210,7 +18066,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &481059440
 GameObject:
@@ -18332,7 +18187,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &487420120
 GameObject:
@@ -18454,7 +18308,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &488431235
 GameObject:
@@ -18576,7 +18429,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &492861341
 GameObject:
@@ -18698,7 +18550,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &499700432
 GameObject:
@@ -18820,7 +18671,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &508329025
 GameObject:
@@ -18942,7 +18792,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &514895390
 GameObject:
@@ -19064,7 +18913,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &523428830
 GameObject:
@@ -19186,7 +19034,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &527951159
 GameObject:
@@ -19308,7 +19155,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &529791813
 GameObject:
@@ -19430,7 +19276,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &530140921
 GameObject:
@@ -19552,7 +19397,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &532114922
 GameObject:
@@ -19674,7 +19518,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &533589330
 GameObject:
@@ -19796,7 +19639,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &534047632
 GameObject:
@@ -19918,7 +19760,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &534772345
 GameObject:
@@ -20040,7 +19881,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &542147399
 GameObject:
@@ -20162,7 +20002,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &547472857
 GameObject:
@@ -20284,7 +20123,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &548382175
 GameObject:
@@ -20406,7 +20244,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &548660579
 GameObject:
@@ -20528,7 +20365,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &555481652
 GameObject:
@@ -20797,7 +20633,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &557714169
 GameObject:
@@ -20919,7 +20754,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &566414029
 GameObject:
@@ -21041,7 +20875,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &568266715
 GameObject:
@@ -21163,7 +20996,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &568844469
 GameObject:
@@ -21285,7 +21117,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &570346531
 GameObject:
@@ -21407,7 +21238,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &571133888
 GameObject:
@@ -21529,7 +21359,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &578409552
 GameObject:
@@ -21651,7 +21480,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &579235939
 GameObject:
@@ -21773,7 +21601,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &580806468
 GameObject:
@@ -21895,7 +21722,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &581880496
 GameObject:
@@ -22017,7 +21843,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &585802405
 GameObject:
@@ -22139,7 +21964,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &591567763
 GameObject:
@@ -22261,7 +22085,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &593292402
 GameObject:
@@ -22383,7 +22206,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &593488452
 GameObject:
@@ -22505,7 +22327,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &600552289
 GameObject:
@@ -22627,7 +22448,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &601478586
 GameObject:
@@ -22749,7 +22569,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &618779202
 GameObject:
@@ -22871,7 +22690,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &620307770
 GameObject:
@@ -22993,7 +22811,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &624303828
 GameObject:
@@ -23115,7 +22932,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &636476486
 GameObject:
@@ -23237,7 +23053,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &641301163
 GameObject:
@@ -23359,7 +23174,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &646225159
 GameObject:
@@ -23481,7 +23295,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &649220395
 GameObject:
@@ -23603,7 +23416,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &649893419
 GameObject:
@@ -23725,7 +23537,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &657458420
 GameObject:
@@ -23847,7 +23658,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &657987541
 GameObject:
@@ -23969,7 +23779,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &664540669
 GameObject:
@@ -24091,7 +23900,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &667168989
 GameObject:
@@ -24213,7 +24021,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &668745163
 GameObject:
@@ -24335,7 +24142,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &671607326
 GameObject:
@@ -24457,7 +24263,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &674338666
 GameObject:
@@ -24579,7 +24384,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &677492792
 GameObject:
@@ -24701,7 +24505,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &678850923
 GameObject:
@@ -24823,7 +24626,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &683318668
 GameObject:
@@ -24945,7 +24747,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &692204902
 GameObject:
@@ -25067,7 +24868,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &693271018
 GameObject:
@@ -25189,7 +24989,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &696217016
 GameObject:
@@ -25311,7 +25110,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &696938228
 GameObject:
@@ -25433,7 +25231,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &697014165
 GameObject:
@@ -25555,7 +25352,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &698082895
 GameObject:
@@ -25677,7 +25473,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &700674341
 GameObject:
@@ -25799,7 +25594,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &705000272
 GameObject:
@@ -25921,7 +25715,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &710712368
 GameObject:
@@ -26043,7 +25836,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &712915435
 GameObject:
@@ -26165,7 +25957,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &714154269
 GameObject:
@@ -26287,7 +26078,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &715330284
 GameObject:
@@ -26409,7 +26199,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &715999293
 GameObject:
@@ -26531,7 +26320,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &718918880
 GameObject:
@@ -26653,7 +26441,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &723233384
 GameObject:
@@ -26775,7 +26562,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &726760797
 GameObject:
@@ -26897,7 +26683,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &726871650
 GameObject:
@@ -27019,7 +26804,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &736032703
 GameObject:
@@ -27141,7 +26925,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &738272995
 GameObject:
@@ -27263,7 +27046,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &741749803
 GameObject:
@@ -27385,7 +27167,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &741847989
 GameObject:
@@ -27507,7 +27288,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &752199773
 GameObject:
@@ -27629,7 +27409,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &755250935
 GameObject:
@@ -27751,7 +27530,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &762158573
 GameObject:
@@ -27873,7 +27651,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &767647278
 GameObject:
@@ -27995,7 +27772,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &767747397
 GameObject:
@@ -28117,7 +27893,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &768244650
 GameObject:
@@ -28239,7 +28014,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &774355663
 GameObject:
@@ -28361,7 +28135,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &777329825
 GameObject:
@@ -28483,7 +28256,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &777795737
 GameObject:
@@ -28605,7 +28377,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &782840504
 GameObject:
@@ -28727,7 +28498,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &783916328
 GameObject:
@@ -28849,7 +28619,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &784262750
 GameObject:
@@ -28971,7 +28740,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &795189481
 GameObject:
@@ -29093,7 +28861,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &800842314
 GameObject:
@@ -29215,7 +28982,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &805636624
 GameObject:
@@ -29337,7 +29103,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &808720185
 GameObject:
@@ -29459,7 +29224,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &811669763
 GameObject:
@@ -29581,7 +29345,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &812240164
 GameObject:
@@ -29703,7 +29466,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &816314179
 GameObject:
@@ -29825,7 +29587,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &832575517
 GameObject:
@@ -29996,7 +29757,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &836340114
 GameObject:
@@ -30118,7 +29878,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &837231839
 GameObject:
@@ -30240,7 +29999,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &843566403
 GameObject:
@@ -30362,7 +30120,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &844938708
 GameObject:
@@ -30484,7 +30241,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &845744466
 GameObject:
@@ -30606,7 +30362,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &845766760
 GameObject:
@@ -30728,7 +30483,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &846460263
 GameObject:
@@ -30850,7 +30604,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &846483878
 GameObject:
@@ -30972,7 +30725,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &848999397
 GameObject:
@@ -31094,7 +30846,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &849273290
 GameObject:
@@ -31216,7 +30967,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &852328525
 GameObject:
@@ -31338,7 +31088,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &860714567
 GameObject:
@@ -31460,7 +31209,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &861043317
 GameObject:
@@ -31582,7 +31330,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &862256535
 GameObject:
@@ -31704,7 +31451,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &866854048
 GameObject:
@@ -31826,7 +31572,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &868281761
 GameObject:
@@ -31948,7 +31693,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &875423025
 GameObject:
@@ -32070,7 +31814,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &875665581
 GameObject:
@@ -32192,7 +31935,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &877708928
 GameObject:
@@ -32314,7 +32056,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &878641595
 GameObject:
@@ -32436,7 +32177,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &886538497
 GameObject:
@@ -32558,7 +32298,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &887957724
 GameObject:
@@ -32680,7 +32419,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &889008336
 GameObject:
@@ -32802,7 +32540,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &890416457
 GameObject:
@@ -32924,7 +32661,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &892499799
 GameObject:
@@ -33046,7 +32782,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &892948563
 GameObject:
@@ -33168,7 +32903,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &900485538
 GameObject:
@@ -33290,7 +33024,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &901752496
 GameObject:
@@ -33412,7 +33145,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &903089192
 GameObject:
@@ -33534,7 +33266,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &906007166
 GameObject:
@@ -33656,7 +33387,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &910129457
 GameObject:
@@ -33778,7 +33508,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &910557656
 GameObject:
@@ -33900,7 +33629,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &911404200
 GameObject:
@@ -34119,7 +33847,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1001 &914790479
 PrefabInstance:
@@ -34146,32 +33873,16 @@ PrefabInstance:
       value: -20
       objectReference: {fileID: 0}
     - target: {fileID: 1966463676252468183, guid: e8af969d4673b4c46be0db068d43e6f9, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1966463676252468183, guid: e8af969d4673b4c46be0db068d43e6f9, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1966463676252468183, guid: e8af969d4673b4c46be0db068d43e6f9, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1966463676252468183, guid: e8af969d4673b4c46be0db068d43e6f9, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1966463676252468183, guid: e8af969d4673b4c46be0db068d43e6f9, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
+      value: -74.703
       objectReference: {fileID: 0}
     - target: {fileID: 1966463676252468183, guid: e8af969d4673b4c46be0db068d43e6f9, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
+      value: -250.95099
       objectReference: {fileID: 0}
     - target: {fileID: 1966463676252468183, guid: e8af969d4673b4c46be0db068d43e6f9, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
+      value: 126.062
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -34298,7 +34009,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &919475867
 GameObject:
@@ -34420,7 +34130,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &921939016
 GameObject:
@@ -34542,7 +34251,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &922399296
 GameObject:
@@ -34664,7 +34372,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &927804251
 GameObject:
@@ -34786,7 +34493,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &931620796
 GameObject:
@@ -34908,7 +34614,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &936956171
 GameObject:
@@ -35030,7 +34735,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &938629500
 GameObject:
@@ -35152,7 +34856,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &939852269
 GameObject:
@@ -35274,7 +34977,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &941620386
 GameObject:
@@ -35396,7 +35098,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &950933410
 GameObject:
@@ -35518,7 +35219,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &951556328
 GameObject:
@@ -35640,7 +35340,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &967564697
 GameObject:
@@ -35762,7 +35461,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &968985119
 GameObject:
@@ -35884,7 +35582,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &972169770
 GameObject:
@@ -36006,7 +35703,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &972655342
 GameObject:
@@ -36128,7 +35824,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &974900219
 GameObject:
@@ -36250,7 +35945,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &979489627
 GameObject:
@@ -36372,7 +36066,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &981764887
 GameObject:
@@ -36494,7 +36187,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &985774110
 GameObject:
@@ -36616,7 +36308,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &987540730
 GameObject:
@@ -36738,7 +36429,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &989039858
 GameObject:
@@ -36860,7 +36550,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &990613998
 GameObject:
@@ -36982,7 +36671,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &996556195
 GameObject:
@@ -37104,7 +36792,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &997376971
 GameObject:
@@ -37226,7 +36913,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &998412197
 GameObject:
@@ -37348,7 +37034,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1000432307
 GameObject:
@@ -37470,7 +37155,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1006369427
 GameObject:
@@ -37592,7 +37276,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1007497794
 GameObject:
@@ -37714,7 +37397,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1012258487
 GameObject:
@@ -37836,7 +37518,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1014863351
 GameObject:
@@ -37958,7 +37639,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1015003554
 GameObject:
@@ -38080,7 +37760,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1021123280
 GameObject:
@@ -38202,7 +37881,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1026040059
 GameObject:
@@ -38324,7 +38002,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1026632919
 GameObject:
@@ -38446,7 +38123,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1031505259
 GameObject:
@@ -38568,7 +38244,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1033852886
 GameObject:
@@ -38690,7 +38365,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1039026421
 GameObject:
@@ -38812,7 +38486,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1039681224
 GameObject:
@@ -38934,7 +38607,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1052023899
 GameObject:
@@ -39056,7 +38728,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1053917148
 GameObject:
@@ -39178,7 +38849,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1056354555
 GameObject:
@@ -39300,7 +38970,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1061811196
 GameObject:
@@ -39422,7 +39091,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1066003329
 GameObject:
@@ -39544,7 +39212,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1074256966
 GameObject:
@@ -39666,7 +39333,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1074728056
 GameObject:
@@ -39788,7 +39454,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1075837657
 GameObject:
@@ -39910,7 +39575,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1082591385
 GameObject:
@@ -40032,7 +39696,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1083235836
 GameObject:
@@ -40154,7 +39817,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1086776645
 GameObject:
@@ -40276,7 +39938,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1086967526
 GameObject:
@@ -40398,7 +40059,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1088920311
 GameObject:
@@ -40520,7 +40180,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1093347660
 GameObject:
@@ -40642,7 +40301,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1095151633
 GameObject:
@@ -40764,7 +40422,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1099510517
 GameObject:
@@ -40886,7 +40543,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1103304634
 GameObject:
@@ -41008,7 +40664,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1106763366
 GameObject:
@@ -41130,7 +40785,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1114776330
 GameObject:
@@ -41252,7 +40906,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1115295632
 GameObject:
@@ -41374,7 +41027,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1122450977
 GameObject:
@@ -41496,7 +41148,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1122729580
 GameObject:
@@ -41618,7 +41269,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1124051671
 GameObject:
@@ -41740,7 +41390,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1126290758
 GameObject:
@@ -41862,7 +41511,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1130775370
 GameObject:
@@ -41984,7 +41632,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1130857086
 GameObject:
@@ -42106,7 +41753,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1132716610
 GameObject:
@@ -42228,7 +41874,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1133535970
 GameObject:
@@ -42350,7 +41995,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1001 &1134223362
 PrefabInstance:
@@ -42529,7 +42173,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1136628565
 GameObject:
@@ -42651,7 +42294,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1136700247
 GameObject:
@@ -42773,7 +42415,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1144105048
 GameObject:
@@ -42895,7 +42536,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1144962201
 GameObject:
@@ -43017,7 +42657,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1146767629
 GameObject:
@@ -43139,7 +42778,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1148361965
 GameObject:
@@ -43261,7 +42899,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1157517778
 GameObject:
@@ -43383,7 +43020,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1160705565
 GameObject:
@@ -43505,7 +43141,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1160825939
 GameObject:
@@ -43627,7 +43262,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1164364607
 GameObject:
@@ -43749,7 +43383,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1167058513
 GameObject:
@@ -43871,7 +43504,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1171695999
 GameObject:
@@ -43993,7 +43625,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1178703472
 GameObject:
@@ -44115,7 +43746,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1181334120
 GameObject:
@@ -44237,7 +43867,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1184712884
 GameObject:
@@ -44359,7 +43988,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1185790267
 GameObject:
@@ -44481,7 +44109,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1192365450
 GameObject:
@@ -44603,7 +44230,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1194065754
 GameObject:
@@ -44815,7 +44441,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1202205604
 GameObject:
@@ -44937,7 +44562,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1205680689
 GameObject:
@@ -45059,7 +44683,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1207810264
 GameObject:
@@ -45181,7 +44804,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1215366788
 GameObject:
@@ -45303,7 +44925,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1216594246
 GameObject:
@@ -45425,7 +45046,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1218286465
 GameObject:
@@ -45547,7 +45167,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1230436005
 GameObject:
@@ -45669,7 +45288,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1230449580
 GameObject:
@@ -45791,7 +45409,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1230649301
 GameObject:
@@ -45913,7 +45530,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1235393032
 GameObject:
@@ -46035,7 +45651,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1238083071
 GameObject:
@@ -46157,7 +45772,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1245513023
 GameObject:
@@ -46279,7 +45893,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1249832635
 GameObject:
@@ -46401,7 +46014,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1252814181
 GameObject:
@@ -46523,7 +46135,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1253256533
 GameObject:
@@ -46645,7 +46256,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1256524349
 GameObject:
@@ -46767,7 +46377,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1258520716
 GameObject:
@@ -46889,7 +46498,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1263361518
 GameObject:
@@ -47011,7 +46619,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1266020952
 GameObject:
@@ -47133,7 +46740,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1267571402
 GameObject:
@@ -47255,7 +46861,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1267860639
 GameObject:
@@ -47377,7 +46982,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1268269766
 GameObject:
@@ -47499,7 +47103,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1275184021
 GameObject:
@@ -47621,7 +47224,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1282516067
 GameObject:
@@ -47743,7 +47345,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1284299461
 GameObject:
@@ -47865,7 +47466,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1284648764
 GameObject:
@@ -47987,7 +47587,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1285559000
 GameObject:
@@ -48109,7 +47708,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1298796665
 GameObject:
@@ -48231,7 +47829,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1304667923
 GameObject:
@@ -48353,7 +47950,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1306476415
 GameObject:
@@ -48475,7 +48071,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1307039994
 GameObject:
@@ -48597,7 +48192,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1313447461
 GameObject:
@@ -48719,7 +48313,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1317101778
 GameObject:
@@ -48841,7 +48434,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1327611381
 GameObject:
@@ -48963,7 +48555,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1331487161
 GameObject:
@@ -49085,7 +48676,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1331885090
 GameObject:
@@ -49207,7 +48797,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1338325603
 GameObject:
@@ -49329,7 +48918,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1339204045
 GameObject:
@@ -49451,7 +49039,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1343744880
 GameObject:
@@ -49573,7 +49160,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1347342407
 GameObject:
@@ -49695,7 +49281,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1355839730
 GameObject:
@@ -49817,7 +49402,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1358807088
 GameObject:
@@ -49939,7 +49523,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1362522508
 GameObject:
@@ -50061,7 +49644,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1367020051
 GameObject:
@@ -50183,7 +49765,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1381858890
 GameObject:
@@ -50305,7 +49886,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1382662075
 GameObject:
@@ -50427,7 +50007,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1395531833
 GameObject:
@@ -50549,7 +50128,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1397109843
 GameObject:
@@ -50671,7 +50249,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1400698431
 GameObject:
@@ -50793,7 +50370,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1400890022
 GameObject:
@@ -50915,7 +50491,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1402331150
 GameObject:
@@ -51037,7 +50612,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1404225895
 GameObject:
@@ -51159,7 +50733,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1405073808
 GameObject:
@@ -51281,7 +50854,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1407354128
 GameObject:
@@ -51403,7 +50975,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1421492676
 GameObject:
@@ -51525,7 +51096,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1424303123
 GameObject:
@@ -51647,7 +51217,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1424569715
 GameObject:
@@ -51769,7 +51338,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1424920090
 GameObject:
@@ -51891,7 +51459,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1431399486
 GameObject:
@@ -52013,7 +51580,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1432060664
 GameObject:
@@ -52135,7 +51701,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1433568138
 GameObject:
@@ -52257,7 +51822,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1436105042
 GameObject:
@@ -52379,7 +51943,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1438892156
 GameObject:
@@ -52501,7 +52064,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1442149762
 GameObject:
@@ -52623,7 +52185,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1445630981
 GameObject:
@@ -52745,7 +52306,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1448244691
 GameObject:
@@ -52867,7 +52427,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1449456923
 GameObject:
@@ -52989,7 +52548,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1450687459
 GameObject:
@@ -53111,7 +52669,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1451364328
 GameObject:
@@ -53233,7 +52790,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1453874982
 GameObject:
@@ -53355,7 +52911,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1454468283
 GameObject:
@@ -53477,7 +53032,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1458196004
 GameObject:
@@ -53599,7 +53153,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1462061542
 GameObject:
@@ -53721,7 +53274,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1462457808
 GameObject:
@@ -53843,7 +53395,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1470510391
 GameObject:
@@ -53965,7 +53516,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1471794405
 GameObject:
@@ -54087,7 +53637,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1473470549
 GameObject:
@@ -54209,7 +53758,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1473794390
 GameObject:
@@ -54331,7 +53879,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1482035968
 GameObject:
@@ -54453,7 +54000,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1487063332
 GameObject:
@@ -54575,7 +54121,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1489387064
 GameObject:
@@ -54697,7 +54242,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1497284895
 GameObject:
@@ -54819,7 +54363,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1499802407
 GameObject:
@@ -54941,7 +54484,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1508500437
 GameObject:
@@ -55063,7 +54605,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1510152119
 GameObject:
@@ -55185,7 +54726,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1512425660
 GameObject:
@@ -55307,7 +54847,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1512810838
 GameObject:
@@ -55429,7 +54968,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1520365888
 GameObject:
@@ -55551,7 +55089,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1525915468
 GameObject:
@@ -55673,7 +55210,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1525916998
 GameObject:
@@ -55795,7 +55331,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!4 &1526668350 stripped
 Transform:
@@ -55922,7 +55457,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1531447515
 GameObject:
@@ -56044,7 +55578,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1531693501
 GameObject:
@@ -56166,7 +55699,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1534361067
 GameObject:
@@ -56288,7 +55820,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1537132346
 GameObject:
@@ -56410,7 +55941,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1549286023
 GameObject:
@@ -56532,7 +56062,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1551396996
 GameObject:
@@ -56654,7 +56183,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1558974247
 GameObject:
@@ -56776,7 +56304,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1569107362
 GameObject:
@@ -56898,7 +56425,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1570644653
 GameObject:
@@ -57020,7 +56546,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1571650012
 GameObject:
@@ -57142,7 +56667,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1577379324
 GameObject:
@@ -57264,7 +56788,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1577981897
 GameObject:
@@ -57386,7 +56909,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1581796704
 GameObject:
@@ -57508,7 +57030,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1581994492
 GameObject:
@@ -57630,7 +57151,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1586629510
 GameObject:
@@ -57752,7 +57272,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1593144195
 GameObject:
@@ -57874,7 +57393,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1599309846
 GameObject:
@@ -57996,7 +57514,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1599865880
 GameObject:
@@ -58118,7 +57635,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1603280747
 GameObject:
@@ -58240,7 +57756,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1606832552
 GameObject:
@@ -58362,7 +57877,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1613644834
 GameObject:
@@ -58484,7 +57998,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1615063045
 GameObject:
@@ -58606,7 +58119,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1618274536
 GameObject:
@@ -58728,7 +58240,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1618754246
 GameObject:
@@ -58850,7 +58361,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1619556122
 GameObject:
@@ -58972,7 +58482,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1620193739
 GameObject:
@@ -59094,7 +58603,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1620735022
 GameObject:
@@ -59216,7 +58724,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1622088788
 GameObject:
@@ -59338,7 +58845,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1630878265
 GameObject:
@@ -59460,7 +58966,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1634249085
 GameObject:
@@ -59582,7 +59087,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1636267144
 GameObject:
@@ -59704,7 +59208,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1639291326
 GameObject:
@@ -59826,7 +59329,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1639464868
 GameObject:
@@ -59948,7 +59450,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1640910931
 GameObject:
@@ -60070,7 +59571,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1640966345
 GameObject:
@@ -60192,7 +59692,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1657393170
 GameObject:
@@ -60314,7 +59813,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1663330363
 GameObject:
@@ -60436,7 +59934,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1667897401
 GameObject:
@@ -60558,7 +60055,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1681187554
 GameObject:
@@ -60680,7 +60176,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1682617606
 GameObject:
@@ -60802,7 +60297,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1683421302
 GameObject:
@@ -60924,7 +60418,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1687619807
 GameObject:
@@ -61046,7 +60539,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1689860126
 GameObject:
@@ -61168,7 +60660,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1691392227
 GameObject:
@@ -61290,7 +60781,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1699487423
 GameObject:
@@ -61412,7 +60902,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1702030606
 GameObject:
@@ -61534,7 +61023,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1702562893
 GameObject:
@@ -62350,7 +61838,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1717184454
 GameObject:
@@ -62472,7 +61959,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!4 &1724023665 stripped
 Transform:
@@ -62599,7 +62085,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1724721081
 GameObject:
@@ -62721,7 +62206,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1725546120
 GameObject:
@@ -62843,7 +62327,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1727886052
 GameObject:
@@ -62965,7 +62448,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1731034940
 GameObject:
@@ -63087,7 +62569,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1738379166
 GameObject:
@@ -63209,7 +62690,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1742209481
 GameObject:
@@ -63331,7 +62811,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1747919341
 GameObject:
@@ -63453,7 +62932,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1752339461
 GameObject:
@@ -63575,7 +63053,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1754849949
 GameObject:
@@ -63697,7 +63174,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1756434278
 GameObject:
@@ -63819,7 +63295,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1756780424
 GameObject:
@@ -63941,7 +63416,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1756910672
 GameObject:
@@ -64063,7 +63537,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1757920962
 GameObject:
@@ -64185,7 +63658,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1760982661
 GameObject:
@@ -64307,7 +63779,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1763542457
 GameObject:
@@ -64429,7 +63900,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1768844307
 GameObject:
@@ -64551,7 +64021,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1769600955
 GameObject:
@@ -64673,7 +64142,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1770072368
 GameObject:
@@ -64795,7 +64263,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1770633434
 GameObject:
@@ -64917,7 +64384,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1771895021
 GameObject:
@@ -65039,7 +64505,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1772477625
 GameObject:
@@ -65161,7 +64626,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1775150021
 GameObject:
@@ -65283,7 +64747,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1777037510
 GameObject:
@@ -65405,7 +64868,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1779163265
 GameObject:
@@ -65527,7 +64989,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1782799273
 GameObject:
@@ -65649,7 +65110,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1784711453
 GameObject:
@@ -65771,7 +65231,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1790612484
 GameObject:
@@ -65893,7 +65352,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1790994583
 GameObject:
@@ -66015,7 +65473,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1793101470
 GameObject:
@@ -66137,7 +65594,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1800369951
 GameObject:
@@ -66259,7 +65715,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1801930966
 GameObject:
@@ -66381,7 +65836,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1802917101
 GameObject:
@@ -66503,7 +65957,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1804176013
 GameObject:
@@ -66625,7 +66078,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1808909896
 GameObject:
@@ -66747,7 +66199,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1809004964
 GameObject:
@@ -66869,7 +66320,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1813659633
 GameObject:
@@ -66991,7 +66441,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1817778631
 GameObject:
@@ -67113,7 +66562,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1824109941
 GameObject:
@@ -67235,7 +66683,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1828008031
 GameObject:
@@ -67357,7 +66804,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1830610357
 GameObject:
@@ -67479,7 +66925,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1831965339
 GameObject:
@@ -67601,7 +67046,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1833874851
 GameObject:
@@ -67723,7 +67167,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1833948426
 GameObject:
@@ -67845,7 +67288,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1838856764
 GameObject:
@@ -67967,7 +67409,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1845624732
 GameObject:
@@ -68089,7 +67530,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1851429309
 GameObject:
@@ -68211,7 +67651,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1862436556
 GameObject:
@@ -68333,7 +67772,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1863592915
 GameObject:
@@ -68455,7 +67893,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1866785014
 GameObject:
@@ -68577,7 +68014,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1871540478
 GameObject:
@@ -68699,7 +68135,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1872202584
 GameObject:
@@ -68821,7 +68256,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1874592871
 GameObject:
@@ -68943,7 +68377,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1896926633
 GameObject:
@@ -69065,7 +68498,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1897708019
 GameObject:
@@ -69187,7 +68619,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1902345600
 GameObject:
@@ -69309,7 +68740,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1906610528
 GameObject:
@@ -69431,7 +68861,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1920403205
 GameObject:
@@ -69553,7 +68982,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1924079860
 GameObject:
@@ -69675,7 +69103,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1928793440
 GameObject:
@@ -69797,7 +69224,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1930885829
 GameObject:
@@ -69919,7 +69345,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1936465745
 GameObject:
@@ -70041,7 +69466,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1939550938
 GameObject:
@@ -70163,7 +69587,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1948046775
 GameObject:
@@ -70285,7 +69708,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1948435611
 GameObject:
@@ -70407,7 +69829,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1950284511
 GameObject:
@@ -70529,7 +69950,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1963669177
 GameObject:
@@ -70651,7 +70071,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1965632677
 GameObject:
@@ -70773,7 +70192,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1970101998
 GameObject:
@@ -70895,7 +70313,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1971330821
 GameObject:
@@ -71017,7 +70434,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1973520476
 GameObject:
@@ -71139,7 +70555,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1975068113
 GameObject:
@@ -71261,7 +70676,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1976581483
 GameObject:
@@ -71383,7 +70797,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1978836232
 GameObject:
@@ -71505,7 +70918,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1979870693
 GameObject:
@@ -71627,7 +71039,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!4 &1982196362 stripped
 Transform:
@@ -71754,7 +71165,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1993519803
 GameObject:
@@ -71876,7 +71286,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1994629640
 GameObject:
@@ -71998,7 +71407,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1994979678
 GameObject:
@@ -72120,7 +71528,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &1995251711
 GameObject:
@@ -72242,7 +71649,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2000117495
 GameObject:
@@ -72364,7 +71770,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2001978347
 GameObject:
@@ -72486,7 +71891,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2007026552
 GameObject:
@@ -72608,7 +72012,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2010177819
 GameObject:
@@ -72730,7 +72133,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2012527335
 GameObject:
@@ -72852,7 +72254,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2012555072
 GameObject:
@@ -72974,7 +72375,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2014372205
 GameObject:
@@ -73096,7 +72496,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2024457785
 GameObject:
@@ -73218,7 +72617,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2036855514
 GameObject:
@@ -73340,7 +72738,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2038521696
 GameObject:
@@ -73462,7 +72859,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2045469654
 GameObject:
@@ -73584,7 +72980,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2048027485
 GameObject:
@@ -73706,7 +73101,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2055812636
 GameObject:
@@ -73828,7 +73222,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2059439455
 GameObject:
@@ -73950,7 +73343,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2061637032
 GameObject:
@@ -74072,7 +73464,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2062420618
 GameObject:
@@ -74194,7 +73585,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2069279982
 GameObject:
@@ -74316,7 +73706,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2076961119
 GameObject:
@@ -74438,7 +73827,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2082777102
 GameObject:
@@ -74560,7 +73948,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2084073436
 GameObject:
@@ -74682,7 +74069,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2098140434
 GameObject:
@@ -74804,7 +74190,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2104148839
 GameObject:
@@ -74926,7 +74311,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2111214975
 GameObject:
@@ -75048,7 +74432,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2116308461
 GameObject:
@@ -75170,7 +74553,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2116980843
 GameObject:
@@ -75292,7 +74674,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2120655316
 GameObject:
@@ -75414,7 +74795,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2123045496
 GameObject:
@@ -75536,7 +74916,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2123385912
 GameObject:
@@ -75658,7 +75037,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2129661794
 GameObject:
@@ -75780,7 +75158,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2130531054
 GameObject:
@@ -75902,7 +75279,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2133777609
 GameObject:
@@ -76024,7 +75400,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2137075160
 GameObject:
@@ -76146,7 +75521,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2137394343
 GameObject:
@@ -76268,7 +75642,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2137730521
 GameObject:
@@ -76390,7 +75763,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2141676882
 GameObject:
@@ -76512,7 +75884,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1 &2144289205
 GameObject:
@@ -76634,7 +76005,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collision
   _isStatic: 1
-  _radius: 0.5
   _size: {x: 1, y: 1, z: 1}
 --- !u!1001 &885159580865381126
 PrefabInstance:

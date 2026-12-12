@@ -117,11 +117,11 @@ public class Octree
             if (target == stat) continue;
 
             Vector3 diff = target.transform.position - stat.transform.position;
-            Vector3 size = stat.HalfSize + target.HalfSize;
+            Vector3 size = stat.GetAABB() + target.GetAABB();
 
-            if (diff.x > size.x) continue;
-            if (diff.z > size.z) continue;
-            if (diff.y > size.y) continue;
+            if (Mathf.Abs(diff.x) > size.x) continue;
+            if (Mathf.Abs(diff.z) > size.z) continue;
+            if (Mathf.Abs(diff.y) > size.y) continue;
 
             target.OnHit(stat);
             stat.OnHit(target);
